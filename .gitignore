@@ -1,0 +1,16 @@
+# 第三方 clone 与构建产物（不纳入本仓库）
+LoopWorkspace/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# ESP-IDF 构建产物
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+
+# IDE
+.idea/
+.vscode/
